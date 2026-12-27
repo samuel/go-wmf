@@ -5,6 +5,8 @@ A Go library and command for reading and writing Windows Metafile (WMF) files, a
 The parser decodes every record type in [MS-WMF]. Rendering supports shapes, pens and brushes of all kinds,
 text, bitmaps, clipping, regions, palettes, flood fills, and raster operations.
 
+The API documentation is at [pkg.go.dev/samuelks.com/wmf](https://pkg.go.dev/samuelks.com/wmf).
+
 [MS-WMF]: https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-wmf/4813e7fd-52d0-4f42-965f-228c8b7488d2
 
 ## Library
